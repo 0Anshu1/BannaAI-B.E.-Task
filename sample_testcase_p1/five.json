@@ -1,0 +1,7 @@
+{
+    "properties": [
+        {"title": "Property A", "type_area": "Carpet", "value_area": "1150.5 sqft", "price": 5752500, "price_sqft": 5000.00},
+        {"title": "Property B", "type_area": "Built-up", "value_area": "95.5 yrds", "price": 5198475, "price_sqft": 6050.50},
+        {"title": "Property C", "type_area": "Carpet", "value_area": "1400 sqft", "price": 6298600, "price_sqft": 4499.00}
+    ]
+}
